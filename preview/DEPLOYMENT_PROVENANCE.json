@@ -1,41 +1,41 @@
 {
   "schemaVersion": 1,
   "sourceRepository": "fiverocks-dev/saju-codi",
-  "sourceCommit": "d8b4aab9898f0ac4cd473904488b2aafd42e0996",
+  "sourceCommit": "e7706ab3fed79d2f92d1e6ffc7025b80ebe2fe25",
   "buildWorkflow": "CI",
-  "buildRunId": "44824235167",
+  "buildRunId": "45017413728",
   "runnerName": "FRD-DESKTOP-01",
-  "builtAt": "2026-11-20T21:58:22.254Z",
+  "builtAt": "2026-11-22T11:34:02.591Z",
   "toolchain": "Next.js 16.3.3 / Node 24 / pnpm 11.23.0",
   "channel": "preview",
   "basePath": "/saju-codi/preview",
   "files": [
     {
       "path": "404.html",
-      "sha256": "9988c4fd88925a5119076c232588598cfc3dc478108bed5315334958f5fd85c3"
+      "sha256": "ac18ceddfc47ad472bc09ce9a689613c510c85a1874e3c3fdbd521bba872d629"
     },
     {
       "path": "__next.__PAGE__.txt",
-      "sha256": "cf1ed093989ac08e9edc51f9cba837e87b11dda653da19de6963d86c0e5195a0"
+      "sha256": "bfb0d329814fc652674ab5a1e637e5c18fe61f9e45a1995d6943487791163794"
     },
     {
       "path": "__next._full.txt",
-      "sha256": "5b84a5de5513e533532e466694fe5b9b1b7c8ee66094221db9e5877276bcdc2e"
+      "sha256": "90fda9a3a51ff43ab8c239fb22464f64e28a1995dfdc40e023bc9f279373959e"
     },
     {
       "path": "__next._tree.txt",
-      "sha256": "d20eb128bdfa6de8ac829e9da0cba1a15d7decb2d732c08ae394f5a3afd05898"
+      "sha256": "5675c3113b03cd5fe055a021419ee628c014ffcefc5ef0ccacd4d994a1bcd687"
     },
     {
-      "path": "_next/static/ak3hCXXf1ly1li0K2C9Nv/_buildManifest.js",
+      "path": "_next/static/XUhZynvpDV-HWKstl-s5C/_buildManifest.js",
       "sha256": "9476e0afd3f9da68a64e6ec58631191fd3eaca62c9f5a377e7517fe9a89e59ea"
     },
     {
-      "path": "_next/static/ak3hCXXf1ly1li0K2C9Nv/_clientMiddlewareManifest.js",
+      "path": "_next/static/XUhZynvpDV-HWKstl-s5C/_clientMiddlewareManifest.js",
       "sha256": "5483e3295dc35dfe29ea932efc85341c916f10ff78ff5b0e965e003710893a4a"
     },
     {
-      "path": "_next/static/ak3hCXXf1ly1li0K2C9Nv/_ssgManifest.js",
+      "path": "_next/static/XUhZynvpDV-HWKstl-s5C/_ssgManifest.js",
       "sha256": "678f6ce2cb80b1fe72fc67e7412be6e2ab6ada083111b64f7c40d35e3cba5e00"
     },
     {
@@ -72,23 +72,23 @@
     },
     {
       "path": "_not-found.html",
-      "sha256": "9988c4fd88925a5119076c232588598cfc3dc478108bed5315334958f5fd85c3"
+      "sha256": "ac18ceddfc47ad472bc09ce9a689613c510c85a1874e3c3fdbd521bba872d629"
     },
     {
       "path": "_not-found.txt",
-      "sha256": "d06fe49f2f20441e303e6eb68729e05810cba8e12abced4843cff56e294ddb23"
+      "sha256": "a0e4990f060af0227cdfcbdd54dd7a65eb143c5d9308a7768094bf7095d58c61"
     },
     {
       "path": "_not-found/__next._full.txt",
-      "sha256": "d06fe49f2f20441e303e6eb68729e05810cba8e12abced4843cff56e294ddb23"
+      "sha256": "a0e4990f060af0227cdfcbdd54dd7a65eb143c5d9308a7768094bf7095d58c61"
     },
     {
       "path": "_not-found/__next._not-found/__PAGE__.txt",
-      "sha256": "8527cf2024accfe0b810d23cc5e471a058a1d8f16f69700fc5e9deccdbe0556d"
+      "sha256": "40b45cdcc930c90cacdfaccb0ac29872028260962376e20e6a63dbc6711360f4"
     },
     {
       "path": "_not-found/__next._tree.txt",
-      "sha256": "d53ef404c6e0efc13abd9cdaf3c623dc5224a70295f5c037b9de2d5d0139e1b3"
+      "sha256": "7a6c147f45caa40c58d989921a8e9f938aeb20c82119d909db2acf788d8010a2"
     },
     {
       "path": "api/health",
@@ -104,11 +104,11 @@
     },
     {
       "path": "index.html",
-      "sha256": "387c50244d420e36e4e1a92c37275e33d7e891fdb49d95015d9d6d0e1e239007"
+      "sha256": "051ee3b19eb25efed10f82019a04d47b19b5a06c5f3662738973a8e3e4e4c492"
     },
     {
       "path": "index.txt",
-      "sha256": "5b84a5de5513e533532e466694fe5b9b1b7c8ee66094221db9e5877276bcdc2e"
+      "sha256": "90fda9a3a51ff43ab8c239fb22464f64e28a1995dfdc40e023bc9f279373959e"
     }
   ]
 }
