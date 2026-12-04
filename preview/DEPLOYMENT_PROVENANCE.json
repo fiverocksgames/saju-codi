@@ -1,41 +1,41 @@
 {
   "schemaVersion": 1,
   "sourceRepository": "fiverocks-dev/saju-codi",
-  "sourceCommit": "e7706ab3fed79d2f92d1e6ffc7025b80ebe2fe25",
+  "sourceCommit": "38fec36b10dfbf4f5db69d5d359b5d1e94cb22fd",
   "buildWorkflow": "CI",
-  "buildRunId": "45017413728",
-  "runnerName": "FRD-DESKTOP-01",
-  "builtAt": "2026-11-22T11:34:02.591Z",
+  "buildRunId": "47316752653",
+  "runnerName": "FRD-DESTOP-02",
+  "builtAt": "2026-12-04T10:38:55.757Z",
   "toolchain": "Next.js 16.3.3 / Node 24 / pnpm 11.23.0",
   "channel": "preview",
   "basePath": "/saju-codi/preview",
   "files": [
     {
       "path": "404.html",
-      "sha256": "ac18ceddfc47ad472bc09ce9a689613c510c85a1874e3c3fdbd521bba872d629"
+      "sha256": "f69f96e4242c57ba6d58299c7fcb963c34f28b4c5ef6d502ba1026c15b3463b3"
     },
     {
       "path": "__next.__PAGE__.txt",
-      "sha256": "bfb0d329814fc652674ab5a1e637e5c18fe61f9e45a1995d6943487791163794"
+      "sha256": "36dcf85a598bc7a0041b292e6cfd032295cdd5fa26f4e4af2135f3f54873f4cd"
     },
     {
       "path": "__next._full.txt",
-      "sha256": "90fda9a3a51ff43ab8c239fb22464f64e28a1995dfdc40e023bc9f279373959e"
+      "sha256": "1732d1d2b5a99a0c74d15003ffe6a8ba18dd3ac6d5ca0c1dd1f685b53b015612"
     },
     {
       "path": "__next._tree.txt",
-      "sha256": "5675c3113b03cd5fe055a021419ee628c014ffcefc5ef0ccacd4d994a1bcd687"
+      "sha256": "f96511fb673893590c693aa450e23b795cdb472c47a466457c5f73cb35d7d098"
     },
     {
-      "path": "_next/static/XUhZynvpDV-HWKstl-s5C/_buildManifest.js",
+      "path": "_next/static/b_8FO5q8pHlgmvIGMOgKQ/_buildManifest.js",
       "sha256": "9476e0afd3f9da68a64e6ec58631191fd3eaca62c9f5a377e7517fe9a89e59ea"
     },
     {
-      "path": "_next/static/XUhZynvpDV-HWKstl-s5C/_clientMiddlewareManifest.js",
+      "path": "_next/static/b_8FO5q8pHlgmvIGMOgKQ/_clientMiddlewareManifest.js",
       "sha256": "5483e3295dc35dfe29ea932efc85341c916f10ff78ff5b0e965e003710893a4a"
     },
     {
-      "path": "_next/static/XUhZynvpDV-HWKstl-s5C/_ssgManifest.js",
+      "path": "_next/static/b_8FO5q8pHlgmvIGMOgKQ/_ssgManifest.js",
       "sha256": "678f6ce2cb80b1fe72fc67e7412be6e2ab6ada083111b64f7c40d35e3cba5e00"
     },
     {
@@ -72,23 +72,23 @@
     },
     {
       "path": "_not-found.html",
-      "sha256": "ac18ceddfc47ad472bc09ce9a689613c510c85a1874e3c3fdbd521bba872d629"
+      "sha256": "f69f96e4242c57ba6d58299c7fcb963c34f28b4c5ef6d502ba1026c15b3463b3"
     },
     {
       "path": "_not-found.txt",
-      "sha256": "a0e4990f060af0227cdfcbdd54dd7a65eb143c5d9308a7768094bf7095d58c61"
+      "sha256": "53ede77e69b826f5046818daea1654cbad6ad6b6aa1b7d83f7dc150e6f2f27ba"
     },
     {
       "path": "_not-found/__next._full.txt",
-      "sha256": "a0e4990f060af0227cdfcbdd54dd7a65eb143c5d9308a7768094bf7095d58c61"
+      "sha256": "53ede77e69b826f5046818daea1654cbad6ad6b6aa1b7d83f7dc150e6f2f27ba"
     },
     {
       "path": "_not-found/__next._not-found/__PAGE__.txt",
-      "sha256": "40b45cdcc930c90cacdfaccb0ac29872028260962376e20e6a63dbc6711360f4"
+      "sha256": "80c2c2a0aea9360e4c8bd02520d1dd70908a2ac3f31eb48a6916c3ae7cd154e4"
     },
     {
       "path": "_not-found/__next._tree.txt",
-      "sha256": "7a6c147f45caa40c58d989921a8e9f938aeb20c82119d909db2acf788d8010a2"
+      "sha256": "7094f283b7821dd2c7fa3f121480906808d18c3486daaf62aeeacdc52497d058"
     },
     {
       "path": "api/health",
@@ -104,11 +104,11 @@
     },
     {
       "path": "index.html",
-      "sha256": "051ee3b19eb25efed10f82019a04d47b19b5a06c5f3662738973a8e3e4e4c492"
+      "sha256": "0ff7b6c35fa0f800422a51f025763b517971edfbe0245d6eca99d7213b19f8bb"
     },
     {
       "path": "index.txt",
-      "sha256": "90fda9a3a51ff43ab8c239fb22464f64e28a1995dfdc40e023bc9f279373959e"
+      "sha256": "1732d1d2b5a99a0c74d15003ffe6a8ba18dd3ac6d5ca0c1dd1f685b53b015612"
     }
   ]
 }
