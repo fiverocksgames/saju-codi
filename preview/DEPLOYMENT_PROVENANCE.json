@@ -1,42 +1,30 @@
 {
   "schemaVersion": 1,
   "sourceRepository": "fiverocks-dev/saju-codi",
-  "sourceCommit": "38fec36b10dfbf4f5db69d5d359b5d1e94cb22fd",
+  "sourceCommit": "e65f70a486e43c3362720503a2202a171a1c1022",
   "buildWorkflow": "CI",
-  "buildRunId": "47316752653",
-  "runnerName": "FRD-DESTOP-02",
-  "builtAt": "2026-12-04T10:38:55.757Z",
+  "buildRunId": "48925784058",
+  "runnerName": "FRD-DESKTOP-03",
+  "builtAt": "2026-12-12T03:43:39.302Z",
   "toolchain": "Next.js 16.3.3 / Node 24 / pnpm 11.23.0",
   "channel": "preview",
   "basePath": "/saju-codi/preview",
   "files": [
     {
       "path": "404.html",
-      "sha256": "f69f96e4242c57ba6d58299c7fcb963c34f28b4c5ef6d502ba1026c15b3463b3"
+      "sha256": "c26219fb8d3be6a0b37ce126dcc237487150e4b71fc91e5b3808f724090c3d46"
     },
     {
       "path": "__next.__PAGE__.txt",
-      "sha256": "36dcf85a598bc7a0041b292e6cfd032295cdd5fa26f4e4af2135f3f54873f4cd"
+      "sha256": "a5601e2e7814e2bba1022fee8fff1479655d15d6ad12a7b70f603f330efdabc2"
     },
     {
       "path": "__next._full.txt",
-      "sha256": "1732d1d2b5a99a0c74d15003ffe6a8ba18dd3ac6d5ca0c1dd1f685b53b015612"
+      "sha256": "2fe3e95fe9a88537548aa0165e995ee7d6e9efefaee7bab3a60087fe42c86d9f"
     },
     {
       "path": "__next._tree.txt",
-      "sha256": "f96511fb673893590c693aa450e23b795cdb472c47a466457c5f73cb35d7d098"
-    },
-    {
-      "path": "_next/static/b_8FO5q8pHlgmvIGMOgKQ/_buildManifest.js",
-      "sha256": "9476e0afd3f9da68a64e6ec58631191fd3eaca62c9f5a377e7517fe9a89e59ea"
-    },
-    {
-      "path": "_next/static/b_8FO5q8pHlgmvIGMOgKQ/_clientMiddlewareManifest.js",
-      "sha256": "5483e3295dc35dfe29ea932efc85341c916f10ff78ff5b0e965e003710893a4a"
-    },
-    {
-      "path": "_next/static/b_8FO5q8pHlgmvIGMOgKQ/_ssgManifest.js",
-      "sha256": "678f6ce2cb80b1fe72fc67e7412be6e2ab6ada083111b64f7c40d35e3cba5e00"
+      "sha256": "891cd805e14481a7f84a88dd62ddf5ec6e87b219abe8d6a1b24730f95a1f8806"
     },
     {
       "path": "_next/static/chunks/0425_tyx5_alm.js",
@@ -71,24 +59,36 @@
       "sha256": "921a0301e197350174993b7fb89c23581aa715f25d1275efd12e6c3ad3f922f0"
     },
     {
+      "path": "_next/static/jdEUjaZueirwDTCFR-_OA/_buildManifest.js",
+      "sha256": "9476e0afd3f9da68a64e6ec58631191fd3eaca62c9f5a377e7517fe9a89e59ea"
+    },
+    {
+      "path": "_next/static/jdEUjaZueirwDTCFR-_OA/_clientMiddlewareManifest.js",
+      "sha256": "5483e3295dc35dfe29ea932efc85341c916f10ff78ff5b0e965e003710893a4a"
+    },
+    {
+      "path": "_next/static/jdEUjaZueirwDTCFR-_OA/_ssgManifest.js",
+      "sha256": "678f6ce2cb80b1fe72fc67e7412be6e2ab6ada083111b64f7c40d35e3cba5e00"
+    },
+    {
       "path": "_not-found.html",
-      "sha256": "f69f96e4242c57ba6d58299c7fcb963c34f28b4c5ef6d502ba1026c15b3463b3"
+      "sha256": "c26219fb8d3be6a0b37ce126dcc237487150e4b71fc91e5b3808f724090c3d46"
     },
     {
       "path": "_not-found.txt",
-      "sha256": "53ede77e69b826f5046818daea1654cbad6ad6b6aa1b7d83f7dc150e6f2f27ba"
+      "sha256": "9a1e53fab9b6474ea32549be4ba25e45286cf159ee4d23516ea1d2c108cb26f7"
     },
     {
       "path": "_not-found/__next._full.txt",
-      "sha256": "53ede77e69b826f5046818daea1654cbad6ad6b6aa1b7d83f7dc150e6f2f27ba"
+      "sha256": "9a1e53fab9b6474ea32549be4ba25e45286cf159ee4d23516ea1d2c108cb26f7"
     },
     {
       "path": "_not-found/__next._not-found/__PAGE__.txt",
-      "sha256": "80c2c2a0aea9360e4c8bd02520d1dd70908a2ac3f31eb48a6916c3ae7cd154e4"
+      "sha256": "74a8684e343d878a5f752bdc883ab8eb170a243a88a812aaaace8e6ee34a3015"
     },
     {
       "path": "_not-found/__next._tree.txt",
-      "sha256": "7094f283b7821dd2c7fa3f121480906808d18c3486daaf62aeeacdc52497d058"
+      "sha256": "8fad90d97d5b6ec7fec1adef92033b7c74c0f9b24e8e051741c61c745c70da05"
     },
     {
       "path": "api/health",
@@ -104,11 +104,11 @@
     },
     {
       "path": "index.html",
-      "sha256": "0ff7b6c35fa0f800422a51f025763b517971edfbe0245d6eca99d7213b19f8bb"
+      "sha256": "287dc98f58a66041d53887a1fd2b78ac8fdd043772725b2d887d06f7e58c993c"
     },
     {
       "path": "index.txt",
-      "sha256": "1732d1d2b5a99a0c74d15003ffe6a8ba18dd3ac6d5ca0c1dd1f685b53b015612"
+      "sha256": "2fe3e95fe9a88537548aa0165e995ee7d6e9efefaee7bab3a60087fe42c86d9f"
     }
   ]
 }
