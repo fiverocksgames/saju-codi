@@ -1,30 +1,42 @@
 {
   "schemaVersion": 1,
   "sourceRepository": "fiverocks-dev/saju-codi",
-  "sourceCommit": "d0d1680231958c2c46e21f86fb93433f90225133",
+  "sourceCommit": "af31e4131585a00fab009d23599402db0924c83b",
   "buildWorkflow": "CI",
-  "buildRunId": "51879221878",
-  "runnerName": "FRD-DESTOP-02",
-  "builtAt": "2026-12-26T01:59:15.113Z",
+  "buildRunId": "51888148342",
+  "runnerName": "FRD-DESKTOP-03",
+  "builtAt": "2026-12-26T03:21:02.518Z",
   "toolchain": "Next.js 16.3.3 / Node 24 / pnpm 11.23.0",
   "channel": "preview",
   "basePath": "/saju-codi/preview",
   "files": [
     {
       "path": "404.html",
-      "sha256": "abf0ae78afaf6e66649409e04a777daf6ca66cb35b8ac806fed7f1e0ff4334ff"
+      "sha256": "a4287b4988556965a1a61b0c50d9fabb5c54d0a118c54ad00ec53e085c7d25bf"
     },
     {
       "path": "__next.__PAGE__.txt",
-      "sha256": "52ddee5a0a47af05e6a1864e480370876067f76945abe3ea262ad3a9ce4464f2"
+      "sha256": "fc6f2f282ea3fd9e42cc3ca0494907fa8f4eaa6407629499ae7e88ea3b77e86f"
     },
     {
       "path": "__next._full.txt",
-      "sha256": "e44d4005d9e6cb70c487c09fc986331cf3722c3fbb652f5d0d08bfb2d4237be1"
+      "sha256": "9d33de3d72b6370dabda8c5d2e5d7e61e922a0a70052ac59726d9c8d1af3f859"
     },
     {
       "path": "__next._tree.txt",
-      "sha256": "9d51b3238bfc4bf75247dd022b910dd214ac15e96e7d82e81f20408ee20a440e"
+      "sha256": "e04160347d15319cad650e5746bfce095e927b427ccaaf6480ba62ed48db6b2e"
+    },
+    {
+      "path": "_next/static/0QVVfpwspILOuXXUzpG19/_buildManifest.js",
+      "sha256": "9476e0afd3f9da68a64e6ec58631191fd3eaca62c9f5a377e7517fe9a89e59ea"
+    },
+    {
+      "path": "_next/static/0QVVfpwspILOuXXUzpG19/_clientMiddlewareManifest.js",
+      "sha256": "5483e3295dc35dfe29ea932efc85341c916f10ff78ff5b0e965e003710893a4a"
+    },
+    {
+      "path": "_next/static/0QVVfpwspILOuXXUzpG19/_ssgManifest.js",
+      "sha256": "678f6ce2cb80b1fe72fc67e7412be6e2ab6ada083111b64f7c40d35e3cba5e00"
     },
     {
       "path": "_next/static/chunks/0425_tyx5_alm.js",
@@ -43,56 +55,44 @@
       "sha256": "6fda58aa7e3f3b19a92425a1c1ee4558f67e6741ce70d4d18fbeb0e162c9f708"
     },
     {
-      "path": "_next/static/chunks/2bnvod214n2pn.css",
-      "sha256": "59ef5a77e4f0c25891fdc2cecd24a89fb0c79e0004d9f40d6f6240802d50e1ca"
+      "path": "_next/static/chunks/2_75kflbjo4i3.css",
+      "sha256": "9ae7555262485f8ea6ac44363a51dd175e5e2f4a04bc77ffc9339e6cc5a100e5"
     },
     {
       "path": "_next/static/chunks/33i_ns8l-62mw.css",
       "sha256": "3d98bfb557a7b8456bab69b51e43b3db3f9076705ed4510305d256bad93fd194"
     },
     {
-      "path": "_next/static/chunks/3lrsl88xe_-8a.js",
-      "sha256": "5734ca2115e2bc9ab102c3ba3692b979cd8dae20451e9bc15a7bf01339c51e38"
+      "path": "_next/static/chunks/39iuuqyep9yo6.js",
+      "sha256": "cc8f3b21676dd830b450c759485b8f9885713b42c2da34b073360765022c362c"
     },
     {
-      "path": "_next/static/chunks/3zg3xa64pbkcf.js",
-      "sha256": "6ea0a66495f231724e79fa312b9e4bd07af6e876425080895d08b0fedc993215"
+      "path": "_next/static/chunks/3lrsl88xe_-8a.js",
+      "sha256": "5734ca2115e2bc9ab102c3ba3692b979cd8dae20451e9bc15a7bf01339c51e38"
     },
     {
       "path": "_next/static/chunks/turbopack-0yanjmebk-g27.js",
       "sha256": "921a0301e197350174993b7fb89c23581aa715f25d1275efd12e6c3ad3f922f0"
     },
     {
-      "path": "_next/static/qP_4zQw0WuX8Cu5sqpEzX/_buildManifest.js",
-      "sha256": "9476e0afd3f9da68a64e6ec58631191fd3eaca62c9f5a377e7517fe9a89e59ea"
-    },
-    {
-      "path": "_next/static/qP_4zQw0WuX8Cu5sqpEzX/_clientMiddlewareManifest.js",
-      "sha256": "5483e3295dc35dfe29ea932efc85341c916f10ff78ff5b0e965e003710893a4a"
-    },
-    {
-      "path": "_next/static/qP_4zQw0WuX8Cu5sqpEzX/_ssgManifest.js",
-      "sha256": "678f6ce2cb80b1fe72fc67e7412be6e2ab6ada083111b64f7c40d35e3cba5e00"
-    },
-    {
       "path": "_not-found.html",
-      "sha256": "abf0ae78afaf6e66649409e04a777daf6ca66cb35b8ac806fed7f1e0ff4334ff"
+      "sha256": "a4287b4988556965a1a61b0c50d9fabb5c54d0a118c54ad00ec53e085c7d25bf"
     },
     {
       "path": "_not-found.txt",
-      "sha256": "052c1a44d68c98bea0246f703695de3594761ca33d710b194f17504b34f3b792"
+      "sha256": "1ae4f115fbd71d560d3412a0b7a1dfce85d120d43fc1d59c1b420b0b6e23f809"
     },
     {
       "path": "_not-found/__next._full.txt",
-      "sha256": "052c1a44d68c98bea0246f703695de3594761ca33d710b194f17504b34f3b792"
+      "sha256": "1ae4f115fbd71d560d3412a0b7a1dfce85d120d43fc1d59c1b420b0b6e23f809"
     },
     {
       "path": "_not-found/__next._not-found/__PAGE__.txt",
-      "sha256": "b0f90c52b609f3a8a1f64050b5a558bf6be608f7bcd03028b4de0ccd80c36f29"
+      "sha256": "f3fe362c3537cb65266f5aad084c37a95b9f8b81554f5a54b71fef3b78600f5d"
     },
     {
       "path": "_not-found/__next._tree.txt",
-      "sha256": "bda3f4585b62aa42ef62becb94a41a4207ebee8f1a96959617a152fb2b6bef30"
+      "sha256": "e9068e3c7881e8042cea8be1962f2ff392e33bd6211780e2ccee7d9a959deab4"
     },
     {
       "path": "api/health",
@@ -223,12 +223,532 @@
       "sha256": "df528677baf13358a5cfdccdb92047fb9ccd90b35b781bffadec68a90ca37ef3"
     },
     {
+      "path": "codi-preview/look/modern/cold/earth.png",
+      "sha256": "8bc61cf127a6a5c2d61bf7412edbbfd9c53f2ca6541f4a946517377017e1ba13"
+    },
+    {
+      "path": "codi-preview/look/modern/cold/fire.png",
+      "sha256": "1dcdb96ca8debd5e6143ea6cbea2f619d8b26e08ff471bcc74b00b19be658c42"
+    },
+    {
+      "path": "codi-preview/look/modern/cold/metal.png",
+      "sha256": "60317589d8dfd4d9be4b78391289051730188f4099aaf910bf6a819081e8b7e7"
+    },
+    {
+      "path": "codi-preview/look/modern/cold/water.png",
+      "sha256": "34776956139a5228266fcc8a46cfdb41fd00978c5ff22569495886bbfe7ff7f2"
+    },
+    {
+      "path": "codi-preview/look/modern/cold/wood.png",
+      "sha256": "db1947a1b4fbc64f738cb2d78d5a20560495f0296eafb7dc07a7557508147b9f"
+    },
+    {
+      "path": "codi-preview/look/modern/cool/earth.png",
+      "sha256": "59201e73df2eff0f64ad4feb0893c887ad484b8c00abc88bc03f429c8f4e1048"
+    },
+    {
+      "path": "codi-preview/look/modern/cool/fire.png",
+      "sha256": "745ee6483b541363afb8d7b553328789574395779ea801a86200f2f03e71b27c"
+    },
+    {
+      "path": "codi-preview/look/modern/cool/metal.png",
+      "sha256": "87717d1bc301e54b59df9a6a6ee9d8676d87f24616f555e13e879bd84d983e9b"
+    },
+    {
+      "path": "codi-preview/look/modern/cool/water.png",
+      "sha256": "95b4bfda20fa9d85ed5c6fb3975bd69c2ee5d3eb02dcb2f6150c52294da90660"
+    },
+    {
+      "path": "codi-preview/look/modern/cool/wood.png",
+      "sha256": "fa13697e476be700aa6fb6e0166235ee21d9e469987cc48c7c05f29a6cf00c64"
+    },
+    {
+      "path": "codi-preview/look/modern/mild/earth.png",
+      "sha256": "ea3803d0edee46ae485e80e31a70b9122de614aad0eda9dd0a6cb92512586e53"
+    },
+    {
+      "path": "codi-preview/look/modern/mild/fire.png",
+      "sha256": "702b20311c76b0be7a63d28354acdf20790a34fb1689be604c399fe787d08dcc"
+    },
+    {
+      "path": "codi-preview/look/modern/mild/metal.png",
+      "sha256": "e9fc521c9e1be1d45566575bc22a83e18471b8ad77b9df55c94dec819f858f60"
+    },
+    {
+      "path": "codi-preview/look/modern/mild/water.png",
+      "sha256": "3b9d4dfcb8cdeec68b3e38357ea22f87e2cecbfe24302924016698721ffcc1d0"
+    },
+    {
+      "path": "codi-preview/look/modern/mild/wood.png",
+      "sha256": "99a19f6b4fa9830f2f34425f25d637fcc40c351d60e7ad1c5951b3d18b3c1209"
+    },
+    {
+      "path": "codi-preview/look/modern/warm/earth.png",
+      "sha256": "527cf1bb381112a4d676dc79f9a6b6adbb42c0861f582702b92e7e9da3ff456e"
+    },
+    {
+      "path": "codi-preview/look/modern/warm/fire.png",
+      "sha256": "ccb23356384ce960e8824c3d7c629e89826136a1392f31fce4bca646a902f1d9"
+    },
+    {
+      "path": "codi-preview/look/modern/warm/metal.png",
+      "sha256": "b7453342823e987a9249ebfe61673d24a123babd43eccc4e4366346bb48b6519"
+    },
+    {
+      "path": "codi-preview/look/modern/warm/water.png",
+      "sha256": "dde22a5c93c2dc62ff293684fbab677e8e1e340a87850fb4e5bea9eaa614d148"
+    },
+    {
+      "path": "codi-preview/look/modern/warm/wood.png",
+      "sha256": "f48e12e51b27c318b10e42c15976f156a58edf94c78aa89b3bb2e1f330a6e983"
+    },
+    {
+      "path": "codi-preview/look/natural/cold/earth.png",
+      "sha256": "fca2d868698eff7cc745c804398273428e67bb9cb278099ce5f66f8a764514d4"
+    },
+    {
+      "path": "codi-preview/look/natural/cold/fire.png",
+      "sha256": "79a85762dce7858c19caf4b363ac8413374ca397ea8324b6931464f6fa0b9daa"
+    },
+    {
+      "path": "codi-preview/look/natural/cold/metal.png",
+      "sha256": "8ca3c1b76d02638a44ca4508100c4d28d0c993af15768eed05c45e1b84ff2a10"
+    },
+    {
+      "path": "codi-preview/look/natural/cold/water.png",
+      "sha256": "8f9f663e50b9b498e9879ee9c979000384304491f18e114131fe45c36180afc4"
+    },
+    {
+      "path": "codi-preview/look/natural/cold/wood.png",
+      "sha256": "d89c8d7037ce4ef85b06e67e5dcee4d7971d79e1abe4685ad906deb39f698b22"
+    },
+    {
+      "path": "codi-preview/look/natural/cool/earth.png",
+      "sha256": "dc7c79e3d87b6f5910a9f46c8e56d91b34bf036f9aed9d1b335792d7c8c3d1d5"
+    },
+    {
+      "path": "codi-preview/look/natural/cool/fire.png",
+      "sha256": "e9c383682ff53bca83ce166f1b13044cf4dee6a9a767b2bbe1a261b0d55eb42c"
+    },
+    {
+      "path": "codi-preview/look/natural/cool/metal.png",
+      "sha256": "0be49f922cd15f8a1cec62bca253352cd8c646e93472cf2cf16ecd3cac53df4b"
+    },
+    {
+      "path": "codi-preview/look/natural/cool/water.png",
+      "sha256": "ba469872a22f375b492a6159d76b39aee48016e3aeb3f3ad52af21e7b489595a"
+    },
+    {
+      "path": "codi-preview/look/natural/cool/wood.png",
+      "sha256": "d0d88fbc4c5094b88d71d9271324a01c0a8ebdc2f4a0d6e70e0cc57e0e54457e"
+    },
+    {
+      "path": "codi-preview/look/natural/mild/earth.png",
+      "sha256": "7c35584b679413c84a099565846cf176020c9eda9bde8432d9e219dc93a0317b"
+    },
+    {
+      "path": "codi-preview/look/natural/mild/fire.png",
+      "sha256": "33d9027f6d919a466a3ac8d5bdc0b120c676fddc6a181bbf02a4a997c7dfcae2"
+    },
+    {
+      "path": "codi-preview/look/natural/mild/metal.png",
+      "sha256": "53868d61716ef661473d738e4fa13020fdfe9c7664d61e8f640931aaf6be246f"
+    },
+    {
+      "path": "codi-preview/look/natural/mild/water.png",
+      "sha256": "c231fb90967b24f03bf415d5b72ac3d485618dfac8a7025bee15ea97af131ebe"
+    },
+    {
+      "path": "codi-preview/look/natural/mild/wood.png",
+      "sha256": "96f0dd3d16498888af27f58c21adced02714b1343fe5ca0f91eaadf40ea93745"
+    },
+    {
+      "path": "codi-preview/look/natural/warm/earth.png",
+      "sha256": "8b41d231cd8b5ce800b7228867b811a24820991fb6b23e80c00d4601fd7ffe3f"
+    },
+    {
+      "path": "codi-preview/look/natural/warm/fire.png",
+      "sha256": "84e28e5584425a8d707fd6846988d8aaa00498f4b9ca1bae3810487bec0f174a"
+    },
+    {
+      "path": "codi-preview/look/natural/warm/metal.png",
+      "sha256": "912aac480421858e109bb718b4eac9202e103e9d0a61c20a61b656c4f28f25aa"
+    },
+    {
+      "path": "codi-preview/look/natural/warm/water.png",
+      "sha256": "74d22d145ef1e5d9f71410308576db09784c356ff6d547d88773bcf8e5f688ed"
+    },
+    {
+      "path": "codi-preview/look/natural/warm/wood.png",
+      "sha256": "9f11dea07e1b6c5b4dfaeba7b4442f252c9fe3de6baf30ddf403167f809f5ab2"
+    },
+    {
+      "path": "codi-preview/look/office_pants/cold/earth.png",
+      "sha256": "51b6959f06bcab2d707bb9cc44816cacf4c0c850455208babef3d3a84d9c9910"
+    },
+    {
+      "path": "codi-preview/look/office_pants/cold/fire.png",
+      "sha256": "5649d8122fdc2b75b1b6b4148d14eb6b9d0d26c58994bc243135b1ef61a94070"
+    },
+    {
+      "path": "codi-preview/look/office_pants/cold/metal.png",
+      "sha256": "c5e6d64ee2f3d1ae40aae88cea63cfc11f983b038f3bc924493169935b8fd12c"
+    },
+    {
+      "path": "codi-preview/look/office_pants/cold/water.png",
+      "sha256": "0e436c20f4f30e195935fec69721bcc8c5c66ce6d37dd29b278af9d03938e6c7"
+    },
+    {
+      "path": "codi-preview/look/office_pants/cold/wood.png",
+      "sha256": "48673043829cea822147dc60c1c5e71f42deef3e6cdba9b5398e60e828b25527"
+    },
+    {
+      "path": "codi-preview/look/office_pants/cool/earth.png",
+      "sha256": "0993f19bb3be11a459afed7fb29d0d315adfedfae4a951ac18908e49133efeeb"
+    },
+    {
+      "path": "codi-preview/look/office_pants/cool/fire.png",
+      "sha256": "cf129969526804d391c8edc018355775d671e7e45b75d34bdfec38decf760c7c"
+    },
+    {
+      "path": "codi-preview/look/office_pants/cool/metal.png",
+      "sha256": "8fc1bc2add3749c633189ce27dd56d72087f8c6248acbd39569514ef7af52a80"
+    },
+    {
+      "path": "codi-preview/look/office_pants/cool/water.png",
+      "sha256": "2ab66de493ccfcd432cf63ef559dfb36b39f06eb312c9aad144e5f4b67989748"
+    },
+    {
+      "path": "codi-preview/look/office_pants/cool/wood.png",
+      "sha256": "3ac855c89a06d76f5112b8336664078f262ae9663e70507a7d0072e9cb77ef48"
+    },
+    {
+      "path": "codi-preview/look/office_pants/mild/earth.png",
+      "sha256": "3d7baaf48b474dde884a86a858ef15f6fbf5397105d54c49c467043816ff72ad"
+    },
+    {
+      "path": "codi-preview/look/office_pants/mild/fire.png",
+      "sha256": "60e6e184fd423cff3eff3bb79ff9068ec6ca2e31aedd120220515833283c3192"
+    },
+    {
+      "path": "codi-preview/look/office_pants/mild/metal.png",
+      "sha256": "09845f1f8310628eb12bdd34f8192236b97363b35704f7c4f97413e3dc6546fc"
+    },
+    {
+      "path": "codi-preview/look/office_pants/mild/water.png",
+      "sha256": "180d6e64f4a0a57fe0ff26f5aefe880e91af8b92e89a66c871e2d2d41a1f4527"
+    },
+    {
+      "path": "codi-preview/look/office_pants/mild/wood.png",
+      "sha256": "2c23947b53c33f35b015d13ffc46fb955d669480b621f145d41956e7775a7e8f"
+    },
+    {
+      "path": "codi-preview/look/office_pants/warm/earth.png",
+      "sha256": "3cca64ec868786bc35d890265f4b64c7abd5daf3fbb90204ca131553fa3a4bec"
+    },
+    {
+      "path": "codi-preview/look/office_pants/warm/fire.png",
+      "sha256": "362b02cc8d24dcf1185ccb029cd6e0d789cdd02eec4b799500d0475e0183d481"
+    },
+    {
+      "path": "codi-preview/look/office_pants/warm/metal.png",
+      "sha256": "fc8e0d51db13c45e56e96951981a7f09f5ded3c074139da90791299669b5bec4"
+    },
+    {
+      "path": "codi-preview/look/office_pants/warm/water.png",
+      "sha256": "18d4b7b7614afa0628fcee314846e3ff9f0b4c0bd63ba6beb3a7a68bd2059d58"
+    },
+    {
+      "path": "codi-preview/look/office_pants/warm/wood.png",
+      "sha256": "0f9c199e12db07a0e0fe4548be066e654051d19d559fad58812fabd8ca40fa1d"
+    },
+    {
+      "path": "codi-preview/look/office_skirt/cold/earth.png",
+      "sha256": "9f1e4fe5136bf1bc09d4e3a6ac1ba2d2ef13428b3e1f174525f6b5f7462df393"
+    },
+    {
+      "path": "codi-preview/look/office_skirt/cold/fire.png",
+      "sha256": "09d930bcaaa8faf4c77ef73b1b986e7aef41cc14769eefcca8a7ecd5441498bf"
+    },
+    {
+      "path": "codi-preview/look/office_skirt/cold/metal.png",
+      "sha256": "170165aba0e969d25c9a783f14f50d41126bfb301fffa1d6c717572fad9e10dd"
+    },
+    {
+      "path": "codi-preview/look/office_skirt/cold/water.png",
+      "sha256": "2d8c0dad022649c88aac3dc138b198159dab54de22b13fda1fd998ac151d8a3c"
+    },
+    {
+      "path": "codi-preview/look/office_skirt/cold/wood.png",
+      "sha256": "e4e92f871fe5febdd84ef4bcbbdae69ecae58cbc88921f107b17725025b486fb"
+    },
+    {
+      "path": "codi-preview/look/office_skirt/cool/earth.png",
+      "sha256": "da5b800090ec983b94706a624300f4fe8bbc616a114b748c4328911e6d98b731"
+    },
+    {
+      "path": "codi-preview/look/office_skirt/cool/fire.png",
+      "sha256": "01095bc5acc2b795cede4bd1d8702a59a37ddd5757d075985c860b7a3333ffc1"
+    },
+    {
+      "path": "codi-preview/look/office_skirt/cool/metal.png",
+      "sha256": "a35dbce61342e47df4ed61a9e9fa72ce11acf13a943ba19448163ff58f6973d7"
+    },
+    {
+      "path": "codi-preview/look/office_skirt/cool/water.png",
+      "sha256": "b9973053093613e7ee1a829bb8dbc215d76b69b49f5c741f051122eb758892e5"
+    },
+    {
+      "path": "codi-preview/look/office_skirt/cool/wood.png",
+      "sha256": "73f531dacc298baf294e98c8ce0bd4e25a8a2ba7e7cf3ae730fe362d287bb058"
+    },
+    {
+      "path": "codi-preview/look/office_skirt/mild/earth.png",
+      "sha256": "c3e28d49fcd8eeb511b9e464e935d524aa20a64455c142fe8a61ee03fc9644d7"
+    },
+    {
+      "path": "codi-preview/look/office_skirt/mild/fire.png",
+      "sha256": "dbb511df261ce6e1bfd4065fd7384574cebf897d8bc38c02a1d6890d9adf4ca7"
+    },
+    {
+      "path": "codi-preview/look/office_skirt/mild/metal.png",
+      "sha256": "9ce8f55eda33c577c43924aed2b801f518241df105c4b111ae4a0318bb7f8ae5"
+    },
+    {
+      "path": "codi-preview/look/office_skirt/mild/water.png",
+      "sha256": "1fc86abe098f74a89f3eed1a34c52d6a50f12fd232620660db1c0c50138f8b42"
+    },
+    {
+      "path": "codi-preview/look/office_skirt/mild/wood.png",
+      "sha256": "f3a87e2c4a09db9ee6433c676b34f8f0ac742138a53c3590bc71a023316e359c"
+    },
+    {
+      "path": "codi-preview/look/office_skirt/warm/earth.png",
+      "sha256": "d21da3b71aa512a661660fbf2eea41f6f7cee8d93c5ced469cd2808309c0a30b"
+    },
+    {
+      "path": "codi-preview/look/office_skirt/warm/fire.png",
+      "sha256": "b868cfca9bc05c6bca72a4aba82afdc888781c26f2ecac844b252bb514f4cd49"
+    },
+    {
+      "path": "codi-preview/look/office_skirt/warm/metal.png",
+      "sha256": "559523b513d8f38523485c7f093166da27bcfe5e54e6366a19bf2ba189e96f2c"
+    },
+    {
+      "path": "codi-preview/look/office_skirt/warm/water.png",
+      "sha256": "1e9d1cbb9fd54bfb23f277324f5b0836d5756e326abd4c87b9cacf9704810c79"
+    },
+    {
+      "path": "codi-preview/look/office_skirt/warm/wood.png",
+      "sha256": "43f93ffbb0b4bbec26585e4b34d96836882fc9fbf6ae8b78004219cff0bc8a36"
+    },
+    {
+      "path": "codi-preview/look/outdoor/cold/earth.png",
+      "sha256": "4cad18327d1ec1f0e6fd230213997ca8c677a8c3e4ac94f0cbac1ac18753fedf"
+    },
+    {
+      "path": "codi-preview/look/outdoor/cold/fire.png",
+      "sha256": "053006597227878f8de0a2200517125b1c710ac2f36961196c571a2a30e53d1b"
+    },
+    {
+      "path": "codi-preview/look/outdoor/cold/metal.png",
+      "sha256": "241de5eafa75dd282a19560eaba5b83f9fa63441ab1253c8a1f7b5b4940e0e11"
+    },
+    {
+      "path": "codi-preview/look/outdoor/cold/water.png",
+      "sha256": "b0cbf1321f4a3750d53bd36eb175c1bd4a9c9fb4886f22300950e902b56e1188"
+    },
+    {
+      "path": "codi-preview/look/outdoor/cold/wood.png",
+      "sha256": "1b8808b7700f73973ba7c94a7384b0bf1da20e26c7d527b40089fb32cf36d3ea"
+    },
+    {
+      "path": "codi-preview/look/outdoor/cool/earth.png",
+      "sha256": "fab8aaa81da9fc177a0df78aa7e170ee6e7cda529b1a2fd35734e74d28edda72"
+    },
+    {
+      "path": "codi-preview/look/outdoor/cool/fire.png",
+      "sha256": "e11388d93a1560baf17470f0df6938a0dedfb986aedd372496978455f9443786"
+    },
+    {
+      "path": "codi-preview/look/outdoor/cool/metal.png",
+      "sha256": "86d2c287104a33e6add5b7709714d0f4992408b61360f7c5ecd561f516b1cb76"
+    },
+    {
+      "path": "codi-preview/look/outdoor/cool/water.png",
+      "sha256": "9b8bde66c579fc8e2a3fa2a768d83bc37cd8ea1acbcff49d88fc9abd2468833d"
+    },
+    {
+      "path": "codi-preview/look/outdoor/cool/wood.png",
+      "sha256": "d4c9596fc6d1ddff0614533750ec2cd8c3e7a0de287807bb15db21979d22c79e"
+    },
+    {
+      "path": "codi-preview/look/outdoor/mild/earth.png",
+      "sha256": "c636ae0354e68f301ca6e58b543ba7ca21f95f3f7d9949954e68da29b89089f9"
+    },
+    {
+      "path": "codi-preview/look/outdoor/mild/fire.png",
+      "sha256": "50254bb94035b8fb75c6dc7c5cf5f028ea3ed5cfe7fc82a9231b2d6bf3f83888"
+    },
+    {
+      "path": "codi-preview/look/outdoor/mild/metal.png",
+      "sha256": "499dcc99a28ce32feb0c7e1996979ebde3c8ed1435b9495d44eb998fe5169a41"
+    },
+    {
+      "path": "codi-preview/look/outdoor/mild/water.png",
+      "sha256": "5519810b169f7faa53f68880e6b122959a55a06ce997b33277c86c47b556fd48"
+    },
+    {
+      "path": "codi-preview/look/outdoor/mild/wood.png",
+      "sha256": "5d9b7362002e65f5c08321c24a43693045dcc16e8d19bc3605973238457c623f"
+    },
+    {
+      "path": "codi-preview/look/outdoor/warm/earth.png",
+      "sha256": "d8bdd6638f57f072c19d3672d56b466f004df09478d858ace8f9220dbd95d4a9"
+    },
+    {
+      "path": "codi-preview/look/outdoor/warm/fire.png",
+      "sha256": "95b1ffdf32738e9c845d9ce6cebf49d1447332367ee21d8724fcf87290fa5832"
+    },
+    {
+      "path": "codi-preview/look/outdoor/warm/metal.png",
+      "sha256": "393d4b88b2869ceb17a20a60f53be366911c933eb85289d2277a693bbf29ac29"
+    },
+    {
+      "path": "codi-preview/look/outdoor/warm/water.png",
+      "sha256": "d810ca4e4509dbd0e7f84ac8ab88fd7880d41419c9b740e6e7332a327debf3cd"
+    },
+    {
+      "path": "codi-preview/look/outdoor/warm/wood.png",
+      "sha256": "b2de1e5f1e699051211945c01b1d6e0f7a31d2a17049153f34888654118fae44"
+    },
+    {
+      "path": "codi-preview/look/preppy/cold/earth.png",
+      "sha256": "9566f2330f71fda49fbd8f5f500d095f9889563d4f35a9a316c679cb9c9431fe"
+    },
+    {
+      "path": "codi-preview/look/preppy/cold/fire.png",
+      "sha256": "340437c37eac742bb5e3626229cd837c820059bfb17c28668448e0b14d86b679"
+    },
+    {
+      "path": "codi-preview/look/preppy/cold/metal.png",
+      "sha256": "32e9d7df6dbfd1095fbf6b645d254b4d82b1eea1599a518996d8bbe1df08312a"
+    },
+    {
+      "path": "codi-preview/look/preppy/cold/water.png",
+      "sha256": "0fea03c8b1da7641e2d735bd36df8ee031b45802285bdb0684946072722864c3"
+    },
+    {
+      "path": "codi-preview/look/preppy/cold/wood.png",
+      "sha256": "8c8ad8853f23410455ba48f13d86e198903b4865bec39cd65de2d6a27bedd09c"
+    },
+    {
+      "path": "codi-preview/look/preppy/cool/earth.png",
+      "sha256": "f060910a78c687a1f35068804fcc2382afda6c550f1a76f56053838059144cc6"
+    },
+    {
+      "path": "codi-preview/look/preppy/cool/fire.png",
+      "sha256": "6e3523405a5721cdca279e1790f61b8d9b0ece2ab5372e3f35ae1ec187f9787d"
+    },
+    {
+      "path": "codi-preview/look/preppy/cool/metal.png",
+      "sha256": "201369b4bb63c23d36b6e04524098664482103994038122ef68b45fa1b81e01c"
+    },
+    {
+      "path": "codi-preview/look/preppy/cool/water.png",
+      "sha256": "711bf98d70bfebac5cc319860d9b7d52418a3e57c970b4ca99418dcfa30a8d42"
+    },
+    {
+      "path": "codi-preview/look/preppy/cool/wood.png",
+      "sha256": "083df4e190c0113a4e110988cc609f05e34beadfbc3146857b77ace6e59cc973"
+    },
+    {
+      "path": "codi-preview/look/preppy/mild/earth.png",
+      "sha256": "7c2d5960e7be732e65304c89be3b7740da3459995900ae2bd5b55af6e1bb9bc7"
+    },
+    {
+      "path": "codi-preview/look/preppy/mild/fire.png",
+      "sha256": "6b9825ba287fdf08dd39bbdd81f2c4e4f57cd8875fc20b254756d04fbfd5e52a"
+    },
+    {
+      "path": "codi-preview/look/preppy/mild/metal.png",
+      "sha256": "f1c35a5d9e42aabeafc197aa777e8f9e62ad23b9be5dcaa7f49ab430b208f32d"
+    },
+    {
+      "path": "codi-preview/look/preppy/mild/water.png",
+      "sha256": "41125d85b32c63b9eb68765c0ec94e7faa9dcae64d43c612276fa1d11a2d37fb"
+    },
+    {
+      "path": "codi-preview/look/preppy/mild/wood.png",
+      "sha256": "254c472eda28064bbbd2ce1cb23aeaae4752142b9d2ecd6f896a2b300e8c7726"
+    },
+    {
+      "path": "codi-preview/look/preppy/warm/earth.png",
+      "sha256": "a291c173122665e192f2c1cdfed6c19bf0888eb0ead8f5446361e5f1a7a9f3a9"
+    },
+    {
+      "path": "codi-preview/look/preppy/warm/fire.png",
+      "sha256": "86d5b71959dab9a044c52832c3c6622343d44fcce28646cff664d4bc5debe1ad"
+    },
+    {
+      "path": "codi-preview/look/preppy/warm/metal.png",
+      "sha256": "2806f83174932b79b8d8d97189408f06a5ff2017aec4a6ed22a16f2673bbe03c"
+    },
+    {
+      "path": "codi-preview/look/preppy/warm/water.png",
+      "sha256": "bf7c8f34026c24b7ea128ab7889764390f8f37c9971d25cb9dbf3e378d0f8635"
+    },
+    {
+      "path": "codi-preview/look/preppy/warm/wood.png",
+      "sha256": "2cd1f3a2be57b474d81ff59127dd3b438c15532b78578d1a981fafc0b5fdd42e"
+    },
+    {
+      "path": "codi-preview/look/street/cool/earth.png",
+      "sha256": "55892f961149c4f90dff3f5a78688c3712ce8d89850ca4a1003698c73476f249"
+    },
+    {
+      "path": "codi-preview/look/street/cool/fire.png",
+      "sha256": "f8d1ee3caf005723a1e006f6dc0982cde7c0e0445ad03bfa4a1bfb38ded7e68e"
+    },
+    {
+      "path": "codi-preview/look/street/cool/metal.png",
+      "sha256": "682af1a37069b8944425f33456840e6b556b4c7761822d3ed131c2f54f51a94a"
+    },
+    {
+      "path": "codi-preview/look/street/cool/water.png",
+      "sha256": "149809fd5557e1d883cd25487477d575fb9dfff6eae20f089627299e8e21f720"
+    },
+    {
+      "path": "codi-preview/look/street/cool/wood.png",
+      "sha256": "6fc49cf08edf6d05811b9fedcd5d9e8eae4d1eb911b57b15c116aaa04529026c"
+    },
+    {
+      "path": "codi-preview/look/street/mild/earth.png",
+      "sha256": "ccea6fffd3b9fd11492ffd6379da4056d8b657ff8942f7c5d0eb6397a30cbac7"
+    },
+    {
+      "path": "codi-preview/look/street/mild/fire.png",
+      "sha256": "6a463b8cf0968d201a2d341f311a3ac71b63a25f45e2cb7b68e57fe452f0ed7f"
+    },
+    {
+      "path": "codi-preview/look/street/mild/metal.png",
+      "sha256": "930b26ae6148c7b8317fb3259d16115ed6136afff2e5f1a64291290a360d2824"
+    },
+    {
+      "path": "codi-preview/look/street/mild/water.png",
+      "sha256": "ef5ae3a9a6b187af3eb999b8cac913472a82ee00c453ced3bbba6400fc01680f"
+    },
+    {
+      "path": "codi-preview/look/street/mild/wood.png",
+      "sha256": "f48730827b7eefa9c0b1fb3fff1d6f0586062b4d14e3d588f24621ebfefa88e1"
+    },
+    {
       "path": "index.html",
-      "sha256": "7a937e4fda43b9d9a99d023374633ee17fb99cb0cfa25fa1ef399f7ddd4c6dff"
+      "sha256": "9e76e96fe17b568f04cc1964ec83772c2adbae17ae6ea86653ecde6eb31c87d5"
     },
     {
       "path": "index.txt",
-      "sha256": "e44d4005d9e6cb70c487c09fc986331cf3722c3fbb652f5d0d08bfb2d4237be1"
+      "sha256": "9d33de3d72b6370dabda8c5d2e5d7e61e922a0a70052ac59726d9c8d1af3f859"
     }
   ]
 }
