@@ -1,42 +1,30 @@
 {
   "schemaVersion": 1,
   "sourceRepository": "fiverocks-dev/saju-codi",
-  "sourceCommit": "599b51361ca7c9861188c335eb48065ca2fae865",
+  "sourceCommit": "14e4653ee842d27cf0808144b9c1c6f31cdbc7e9",
   "buildWorkflow": "CI",
-  "buildRunId": "52101626459",
-  "runnerName": "FRD-DESTOP-02",
-  "builtAt": "2026-12-27T11:47:21.739Z",
+  "buildRunId": "52682633838",
+  "runnerName": "FRD-DESKTOP-03",
+  "builtAt": "2026-12-30T05:08:04.146Z",
   "toolchain": "Next.js 16.3.3 / Node 24 / pnpm 11.23.0",
   "channel": "preview",
   "basePath": "/saju-codi/preview",
   "files": [
     {
       "path": "404.html",
-      "sha256": "f7646dac6aa942ffff8b5900d79260151c4943c14d26800b366d161b8769a71a"
+      "sha256": "e199fa3fd4f1a1f9ec9f4add7379a78f97ae9fe73128cc66d2b90c85aa4386fd"
     },
     {
       "path": "__next.__PAGE__.txt",
-      "sha256": "a870eec03e0d7b4ef37b48d14775f3594e9d175c01742685c1c3ebf7f375957c"
+      "sha256": "290ed32a4e133fc9070a5d642aa93537f63c01a095644c1f7ba4fee68a14540c"
     },
     {
       "path": "__next._full.txt",
-      "sha256": "29762dce57482ccdca8080be4f350d77a3f38a604316051448364fe78972333c"
+      "sha256": "63159df6624ce8cf975399f8b9741417d65dbf694d446629567b4bf2fffd51c1"
     },
     {
       "path": "__next._tree.txt",
-      "sha256": "7c700098b1364d9d7e20d3fc548554acdecee74a9150bfae255c13f69ec9653b"
-    },
-    {
-      "path": "_next/static/W3eCwsWatxSvn7dG4XPLI/_buildManifest.js",
-      "sha256": "9476e0afd3f9da68a64e6ec58631191fd3eaca62c9f5a377e7517fe9a89e59ea"
-    },
-    {
-      "path": "_next/static/W3eCwsWatxSvn7dG4XPLI/_clientMiddlewareManifest.js",
-      "sha256": "5483e3295dc35dfe29ea932efc85341c916f10ff78ff5b0e965e003710893a4a"
-    },
-    {
-      "path": "_next/static/W3eCwsWatxSvn7dG4XPLI/_ssgManifest.js",
-      "sha256": "678f6ce2cb80b1fe72fc67e7412be6e2ab6ada083111b64f7c40d35e3cba5e00"
+      "sha256": "5368c6a9daf5225b386836b994ccc2013738466ee2cdc01c4267cda62acfd602"
     },
     {
       "path": "_next/static/chunks/0425_tyx5_alm.js",
@@ -47,12 +35,12 @@
       "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683"
     },
     {
-      "path": "_next/static/chunks/1hrxtomnhlooa.js",
-      "sha256": "9435c07058eb8dfd678dfcf0a39a44260f43c8918e37291a58be481f54de761a"
+      "path": "_next/static/chunks/1-m6w72g-ypbm.js",
+      "sha256": "ef0a5085a7aaec54c6738afbdba275de3f74205f48c39a891a8515d9a6959175"
     },
     {
-      "path": "_next/static/chunks/1qw0kfbcscd8g.js",
-      "sha256": "abfe5c50a5a0936cbbca8cd579976c9a78182382b56763cb31d684a85d97e44f"
+      "path": "_next/static/chunks/1hrxtomnhlooa.js",
+      "sha256": "9435c07058eb8dfd678dfcf0a39a44260f43c8918e37291a58be481f54de761a"
     },
     {
       "path": "_next/static/chunks/22pithwr23s_y.js",
@@ -67,32 +55,44 @@
       "sha256": "5734ca2115e2bc9ab102c3ba3692b979cd8dae20451e9bc15a7bf01339c51e38"
     },
     {
-      "path": "_next/static/chunks/440ieay1q-i5p.css",
-      "sha256": "639edf24c94823519a02a2f79d0e36c84a5b601f88374b95e878ece322bddc69"
+      "path": "_next/static/chunks/3nggya4as0kjz.css",
+      "sha256": "7326d798f6108fd43d2f5318c5061a66925fffc13a17b0cacec2ff3e86769344"
     },
     {
       "path": "_next/static/chunks/turbopack-0yanjmebk-g27.js",
       "sha256": "921a0301e197350174993b7fb89c23581aa715f25d1275efd12e6c3ad3f922f0"
     },
     {
+      "path": "_next/static/okXPnfVoQLvBHNtuWrLgT/_buildManifest.js",
+      "sha256": "9476e0afd3f9da68a64e6ec58631191fd3eaca62c9f5a377e7517fe9a89e59ea"
+    },
+    {
+      "path": "_next/static/okXPnfVoQLvBHNtuWrLgT/_clientMiddlewareManifest.js",
+      "sha256": "5483e3295dc35dfe29ea932efc85341c916f10ff78ff5b0e965e003710893a4a"
+    },
+    {
+      "path": "_next/static/okXPnfVoQLvBHNtuWrLgT/_ssgManifest.js",
+      "sha256": "678f6ce2cb80b1fe72fc67e7412be6e2ab6ada083111b64f7c40d35e3cba5e00"
+    },
+    {
       "path": "_not-found.html",
-      "sha256": "f7646dac6aa942ffff8b5900d79260151c4943c14d26800b366d161b8769a71a"
+      "sha256": "e199fa3fd4f1a1f9ec9f4add7379a78f97ae9fe73128cc66d2b90c85aa4386fd"
     },
     {
       "path": "_not-found.txt",
-      "sha256": "c2ee34a25badaca1b991c50cfb43ad8c45a025ffc25ee6dc9e709dfc28ed6277"
+      "sha256": "8819202fbe06f7b9119950f2eb44253513931c4c468e8f2a4121c027fbda38d9"
     },
     {
       "path": "_not-found/__next._full.txt",
-      "sha256": "c2ee34a25badaca1b991c50cfb43ad8c45a025ffc25ee6dc9e709dfc28ed6277"
+      "sha256": "8819202fbe06f7b9119950f2eb44253513931c4c468e8f2a4121c027fbda38d9"
     },
     {
       "path": "_not-found/__next._not-found/__PAGE__.txt",
-      "sha256": "13756089a10d639fe67fc6781cd15a97e57acce979e13040dfae46f0d63f73b8"
+      "sha256": "6e6b327d3ba4238362bbf466da3538476f0d84fcd0a31a1abdb570c3d6292a6f"
     },
     {
       "path": "_not-found/__next._tree.txt",
-      "sha256": "dcfc378fd4543faf97dca04593af69f2eec4bd595f4b17f058a9a20d9f50290c"
+      "sha256": "70fa93b6e99727bf05abc3e6feee8aef5b4c4b30bcdf3c73ee2c96e1159382e9"
     },
     {
       "path": "api/health",
@@ -748,11 +748,11 @@
     },
     {
       "path": "index.html",
-      "sha256": "e84e626304e078bf78d2996ceaee5a0fb29e49828363bf180efc083b3e039756"
+      "sha256": "1e4c035442ddf1697406b145ef3df75d143b38dd76afc6a39748896aaa1ec957"
     },
     {
       "path": "index.txt",
-      "sha256": "29762dce57482ccdca8080be4f350d77a3f38a604316051448364fe78972333c"
+      "sha256": "63159df6624ce8cf975399f8b9741417d65dbf694d446629567b4bf2fffd51c1"
     }
   ]
 }
